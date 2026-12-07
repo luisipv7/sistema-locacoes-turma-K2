@@ -16,3 +16,5 @@ serem vinculados a um tenant; as datas adicionadas recebem a data da migracao.
 `SQLModel.metadata.create_all()` cria tabelas ausentes, mas nao atualiza
 as colunas de tabelas existentes. O `db01.sql` atualizado serve para novas
 instalacoes; bancos existentes precisam da migracao acima.
+
+Entrega - Everton
